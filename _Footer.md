@@ -1,1 +1,1 @@
-![title_bm.png](https://chayoung-choi.github.io/pwa.link-manager/static/img/title_bm.png)
+![title_bm.png](https://chayoung-choi.github.io/link-manager.pwa/static/img/title_bm.png)
